@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Hyperlink?>
+<?import javafx.scene.control.ScrollPane?>
+
+        .control.ToolBar?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.ColumnConstraints?>
+<?import javafx.scene.layout.GridPane?>
+<?import javafx.scene.layout.RowConstraints?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.text.Text?>
+
+<GridPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="400.0" prefWidth="600.0" style="-fx-background-color: #AAAAFF;" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.frontend.ChatsPageController">
+  <columnConstraints>
+      <ColumnConstraints hgrow="SOMETIMES" minWidth="10.0" percentWidth="3.0" prefWidth="100.0" />
+      <ColumnConstraints hgrow="SOMETIMES" minWidth="10.0" percentWidth="30.0" prefWidth="100.0" />
+      <ColumnConstraints hgrow="SOMETIMES" minWidth="10.0" percentWidth="3.0" prefWidth="100.0" />
+    <ColumnConstraints hgrow="SOMETIMES" minWidth="10.0" percentWidth="25.0" prefWidth="100.0" />
+    <ColumnConstraints hgrow="SOMETIMES" minWidth="10.0" percentWidth="30.0" prefWidth="100.0" />
+      <ColumnConstraints hgrow="SOMETIMES" minWidth="10.0" percentWidth="10.0" prefWidth="100.0" />
+      <ColumnConstraints hgrow="SOMETIMES" minWidth="10.0" percentWidth="3.0" prefWidth="100.0" />
+  </columnConstraints>
+  <rowConstraints>
+      <RowConstraints minHeight="10.0" percentHeight="10.0" prefHeight="30.0" vgrow="SOMETIMES" />
+      <RowConstraints minHeight="10.0" percentHeight="7.0" prefHeight="30.0" vgrow="SOMETIMES" />
+    <RowConstraints minHeight="10.0" percentHeight="30.0" prefHeight="30.0" vgrow="SOMETIMES" />
+    <RowConstraints minHeight="10.0" percentHeight="30.0" prefHeight="30.0" vgrow="SOMETIMES" />
+    <RowConstraints minHeight="10.0" percentHeight="4.0" prefHeight="30.0" vgrow="SOMETIMES" />
+      <RowConstraints minHeight="10.0" percentHeight="7.0" prefHeight="30.0" vgrow="SOMETIMES" />
+      <RowConstraints minHeight="10.0" percentHeight="12.0" prefHeight="30.0" vgrow="SOMETIMES" />
+      <RowConstraints minHeight="10.0" percentHeight="3.0" prefHeight="30.0" vgrow="SOMETIMES" />
+  </rowConstraints>
+   <children>
+      <ToolBar prefHeight="40.0" prefWidth="200.0" style="-fx-background-color: #000044;" GridPane.columnSpan="2147483647" GridPane.valignment="TOP">
+        <items>
+          <Button mnemonicParsing="false" onAction="#goHome" style="-fx-background-color: #6677FF;">
+               <graphic>
+                  <ImageView fitHeight="25.0" fitWidth="25.0" pickOnBounds="true" preserveRatio="true">
+                     <image>
+                        <Image url="@3545435.png" />
+                     </image>
+                  </ImageView>
+               </graphic></Button>
+            <Button mnemonicParsing="false" onAction="#goRequest" style="-fx-background-color: #5555FF;">
+               <graphic>
+                  <ImageView fitHeight="25.0" fitWidth="25.0" pickOnBounds="true" preserveRatio="true">
+                     <image>
+                        <Image url="@add-icon-png-2479.png" />
+                     </image>
+                  </ImageView>
+               </graphic></Button>
+            <Button mnemonicParsing="false" onAction="#goProfile" style="-fx-background-color: #4444EE;">
+               <graphic>
+                  <ImageView fitHeight="25.0" fitWidth="25.0" pickOnBounds="true" preserveRatio="true">
+                     <image>
+                        <Image url="@684833.png" />
+                     </image>
+                  </ImageView>
+               </graphic></Button>
+            <Button mnemonicParsing="false" onAction="#goAdmin" style="-fx-background-color: #4444CC;">
+               <graphic>
+                  <ImageView fitHeight="25.0" fitWidth="25.0" pickOnBounds="true" preserveRatio="true">
+                     <image>
+                        <Image url="@3729.png" />
+                     </image>
+                  </ImageView>
+               </graphic></Button>
+        </items>
+      </ToolBar>
+      <VBox prefHeight="200.0" prefWidth="100.0" style="-fx-border-color: #BBBBFF;" GridPane.columnIndex="1" GridPane.rowIndex="2" GridPane.rowSpan="5">
+         <children>
+            <ScrollPane prefHeight="321.0" prefWidth="135.0" style="-fx-background-color: #BBBBFF; -fx-border-color: #CCCCFF;">
+               <content>
+                  <VBox prefWidth="131.0">
+                     <children>
+                        <Hyperlink text="Chat with xxx" />
+                        <Hyperlink text="Chat with xxx" />
+                        <Hyperlink text="Chat with xxx" VBox.vgrow="ALWAYS" />
+                     </children>
+                  </VBox>
+               </content>
+            </ScrollPane>
+         </children>
+      </VBox>
+      <VBox prefHeight="244.0" prefWidth="419.0" GridPane.columnIndex="3" GridPane.columnSpan="3" GridPane.rowIndex="2" GridPane.rowSpan="3">
+         <children>
+            <ScrollPane prefHeight="285.0" prefWidth="411.0">
+               <content>
+                  <VBox prefHeight="82.0" prefWidth="437.0">
+                     <children>
+                        <Text strokeType="OUTSIDE" strokeWidth="0.0" text="xxx: &lt;time&gt;" wrappingWidth="339.21630859375" />
+                        <Text strokeType="OUTSIDE" strokeWidth="0.0" text="Hey, where should we meet?" wrappingWidth="338.21630859375" />
+                        <Text strokeType="OUTSIDE" strokeWidth="0.0" text="(1 line of space)" textAlignment="CENTER" wrappingWidth="340.21630859375" />
+                        <Text strokeType="OUTSIDE" strokeWidth="0.0" text="You: &lt;time&gt;" wrappingWidth="337.21630859375" />
+                        <Text strokeType="OUTSIDE" strokeWidth="0.0" text="I think we should meet at the Padang." wrappingWidth="342.21630859375" />
+                     </children>
+                  </VBox>
+               </content>
+            </ScrollPane>
+         </children>
+      </VBox>
+      <Text strokeType="OUTSIDE" strokeWidth="0.0" text="Type message below..." GridPane.columnIndex="3" GridPane.rowIndex="5" />
+      <TextField promptText="Type message..." GridPane.columnIndex="3" GridPane.columnSpan="2" GridPane.rowIndex="6" />
+      <Button alignment="CENTER" mnemonicParsing="false" style="-fx-background-color: #7777ff;" text="Send!" textFill="WHITE" GridPane.columnIndex="5" GridPane.halignment="CENTER" GridPane.rowIndex="6" />
+   </children>
+</GridPane>
